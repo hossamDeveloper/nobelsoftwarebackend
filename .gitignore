@@ -1,0 +1,12 @@
+node_modules
+
+*.env
+.env.local
+
+logs
+
+data
+
+dist
+
+*.old.ts
